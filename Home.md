@@ -1,3 +1,5 @@
 Welcome to the GUI-Maker wiki!
 To Do:
-* Undo-Redo
+Remove Disadvanteges:
+* Elements represented by Pixmaps, so you can't see some changes: color, font etc.
+* No binary
